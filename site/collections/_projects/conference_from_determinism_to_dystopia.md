@@ -1,6 +1,6 @@
 ---
 _schema: default
-date: 2025-06-11T07:30:00Z
+date: 2025-06-11
 title: Conference
 subtitle: "From Determinism to Dystopia: Industry-Driven Narratives and the EU AI Act"
 image: /uploads/1280px-naples-italy-a-view-over-bay-of-naples-port-of-naples-and-mt-vesuvius.jpg
