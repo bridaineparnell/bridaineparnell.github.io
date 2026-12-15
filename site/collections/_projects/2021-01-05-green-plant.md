@@ -4,6 +4,7 @@ date: 2024-09-01T05:20:00Z
 title: Current Research
 subtitle: PhD Thesis
 image: /uploads/talking-to-ai-yutong-lui-kingston-school-of-art-3508x4961.jpg
+image_caption: "Yutong Lui & Kingston School of Art [Better Images of AI](https://betterimagesofai.org) / [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
 ---
 I'm investigating how text encoding in online webforms is embedding error in data systems and digital identities by failing to accurately represent names outside of the Anglosphere. Many webforms don't take diacritical marks (so-called ‘special characters’ like the Irish síneadh fada or the French circumflex), so users have to perform an anglicisation of their name in order to gain access to digital services, stripping out the accents so that their name is “acceptable” to the system. This is a racial microaggression, a systematic cultural erasure that is lodged in the infrastructure of layered technology systems, where the capabilities of the cutting edge are limited by the affordances of the foundations.
 
