@@ -2,9 +2,9 @@
 _schema: default
 date: 2025-12-03T07:50:00Z
 title: Conference Panel
-subtitle: 'Regimes of Control: Digital Identities and Technological Entanglements'
+subtitle: "Regimes of Control: Digital Identities and Technological Entanglements"
 image: /uploads/1280px-bgc-skyline-bf-homes-drone-distant-au-paranaque-city-01-04-2026.jpg
-image_caption: " Patrickroque01 via Wikimedia Commons / [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+image_caption: " Skyline of Manila / Patrickroque01 via Wikimedia Commons / [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
 ---
 My submission *Alphabet and algorithm: social, political and technological entanglements in digital identity* was part of a threaded workshop with Geoff Bowker, University of California, Irvine, and Bono Olgado, University of the Philippines at the **Critical Computing Gathering** during IFDIK 2025.
 
