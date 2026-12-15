@@ -1,6 +1,6 @@
 ---
 _schema: default
-date: 2025-04-30T06:20:00Z
+date: 2025-04-30
 title: Journal
 subtitle: "The tourist: An experiment in co-creation and response"
 image: /uploads/lonethomasky-bits-baumedistortedlake-trees-2560x3612.png
