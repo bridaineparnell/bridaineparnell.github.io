@@ -8,8 +8,9 @@ image_caption: "Yutong Lui & Kingston School of Art [Better Images of AI](https:
 ---
 I'm investigating how text encoding in online webforms is embedding error in data systems and digital identities by failing to accurately represent names outside of the Anglosphere. Many webforms don't take diacritical marks (so-called ‘special characters’ like the Irish síneadh fada or the French circumflex), so users have to perform an anglicisation of their name in order to gain access to digital services, stripping out the accents so that their name is “acceptable” to the system. This is a racial microaggression, a systematic cultural erasure that is lodged in the infrastructure of layered technology systems, where the capabilities of the cutting edge are limited by the affordances of the foundations.
 
-![Image of error message on inputting characters with diacritics in name box online](/uploads/whoops.png){: style="text-align: center; max-width: 320px; margin: 0 0 1rem 1.5rem;" }
+![Image of error message on inputting characters with diacritics in name box online](/uploads/whoops.png){: style="display: block; max-width: 320px; margin: 0 auto 0.5rem auto;" }
 *Image of error message on inputting characters with diacritics in name box online*
+{: style="text-align: center;" }
 
 My research aims to highlight the social impacts of name misrepresentation on culture and identity, linking these to current discourse on data coloniality and linguistic imperialism. It also examines the technological impacts, from restricted digital access to potential representational and cultural bias in NLP-enabled systems today and into the future. I seek to understand if large language models (LLMs) process multilingual names differently and what the real-world implications may be.
 
