@@ -2,9 +2,12 @@
 _schema: default
 date: 2025-06-11T07:30:00Z
 title: Conference
-subtitle: 'From Determinism to Dystopia: Industry-Driven Narratives and the EU AI Act'
+subtitle: "From Determinism to Dystopia: Industry-Driven Narratives and the EU AI Act"
 image: /uploads/1280px-naples-italy-a-view-over-bay-of-naples-port-of-naples-and-mt-vesuvius.jpg
-image_caption: "© Vyacheslav Argenberg / http://www.vascoplanet.com / [Wikimedia Commons](https://commons.wikimedia.org/) / [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+image_caption: >-
+  City of Naples / © [Vyacheslav Argenberg](http://www.vascoplanet.com) via
+  [Wikimedia Commons](https://commons.wikimedia.org/) / [CC BY
+  4.0](https://creativecommons.org/licenses/by/4.0/)
 ---
 As governments and industry seek to embed AI ever more deeply into daily life, those grappling to understand its impacts are at a disadvantage. Policymakers, regulators and media observers frequently lack the technological expertise they need to understand these systems, all the more so when their inner workings are tightly-held commercial secrets. With few other options, they are obliged to turn to the AI industry itself, its CEOs and senior executives, to understand AI systems and their uses. This gives the industry a powerful platform from which to pursue their own agendas and control the stories that form AI’s master narratives. But while they dominate the news-cycle, are they having a real-world effect?
 
