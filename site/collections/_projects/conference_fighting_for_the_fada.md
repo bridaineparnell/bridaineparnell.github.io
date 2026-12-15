@@ -1,6 +1,6 @@
 ---
 _schema: default
-date: 2025-09-06T15:40:00Z
+date: 2025-09-06
 title: Conference
 subtitle: >-
   Fighting for the Fada: Digital Misrepresentation and Cultural Erasure in
