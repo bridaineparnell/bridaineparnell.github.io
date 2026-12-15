@@ -1,6 +1,6 @@
 ---
 _schema: default
-date: 2024-09-01T05:20:00Z
+date: 2028-09-01
 title: Current Research
 subtitle: PhD Thesis
 image: /uploads/talking-to-ai-yutong-lui-kingston-school-of-art-3508x4961.jpg
