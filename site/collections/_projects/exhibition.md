@@ -1,10 +1,10 @@
 ---
 _schema: default
-date: 2025-04-12T09:00:00Z
+date: 2025-04-12
 title: Exhibition
 subtitle: What's in a Name? Exploring Personal Name (Mis)Representation Online
 image: /uploads/me-and-participants.jpg
-image_caption: "Explaining the system to attendees of the Edinburgh Science Festival"
+image_caption: Explaining the system to attendees of the Edinburgh Science Festival
 ---
 At the **Edinburgh Science Festival** in 2025, participants were invited to engage with the issue of digital name misrepresentation through a reversal of roles, where English-language names input into the interactive exhibit met the sort of culturally insensitive error warnings usually reserved for those with names in other languages - "Whoops! That's not a name. Please try again."
 
