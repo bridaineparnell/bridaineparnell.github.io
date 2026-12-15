@@ -26,6 +26,7 @@ collections:
   projects:
     output: true
     permalink: /project/:slug/
+    sort_by: date
   testimonials:
     output: false
   posts:
