@@ -7,7 +7,7 @@ content:
     label: Projects
     type: collection
     path: site/collections/_projects
-    filename: "{fields.title}.md"
+    filename: "{fields.title}_{fields.subtitle}.md"
     view:
       fields: [title, subtitle, date, image]
     fields:
