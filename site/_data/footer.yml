@@ -1,0 +1,11 @@
+footer_menu__settings:
+  menu__items:
+    - title: 'Home'
+      url: '/'
+    - title: 'Projects'
+      url: '/projects/'
+    - title: 'About'
+      url: '/about/'
+
+copyright_text_html: >-
+  <p> All content copyright Bríd-Áine Parnell © 2026 • All rights reserved. Template by <a href="https://cloudcannon.com/">CloudCannon</a>.</p>
