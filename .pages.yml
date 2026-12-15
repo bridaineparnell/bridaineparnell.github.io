@@ -10,18 +10,25 @@ content:
     view:
       fields: [title, subtitle, date, image]
     fields:
+      - name: _schema
+        label: Schema
+        type: string
+        default: default
+      - name: date
+        label: Date
+        type: string
       - name: title
         label: Title
         type: string
       - name: subtitle
         label: Subtitle
         type: string
-      - name: date
-        label: Date
-        type: string
       - name: image
         label: Cover Image
         type: image
+      - name: image_caption
+        label: Image Caption
+        type: text
       - name: body
         label: Content
         type: rich-text
