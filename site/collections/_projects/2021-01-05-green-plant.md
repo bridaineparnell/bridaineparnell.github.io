@@ -19,9 +19,7 @@ My research aims to highlight the social impacts of name misrepresentation on cu
 
 The findings of this project are expected to offer new insights into social and cultural harms hidden within modern data infrastructures, the technological obstacles to effective and efficient natural language processing, and how these two issues intersect. I hope they will be useful to academics considering the social and ethical impacts of natural language processing, and those who work in multilingual NLP and digital access issues. In a wider context, the research should be helpful to developers, designers and policymakers involved in decision-making around the implementation of new technologies and the adoption of text encoding standards.
 
-[![School of Informatics, University of Edinburgh](/uploads/University_of_Edinburgh_School_of_Informatics_Logo.gif){: style="max-height: 60px; width: auto; display: inline-block; vertical-align: middle; margin: 0 1rem;" }](https://informatics.ed.ac.uk/){: style="display: inline-block; vertical-align: middle; margin: 0 1rem; text-decoration: none; border-bottom: none;" }
-
-[![CDT in Designing Responsible Natural Language Processing](/uploads/DR-NLP-LogoLong-Variant2WithGraphic-whitenoborder.png){: style="max-height: 60px; width: auto; display: inline-block; vertical-align: middle; margin: 0 1rem;" }](https://www.responsiblenlp.org/){: style="display: inline-block; vertical-align: middle; margin: 0 1rem; text-decoration: none; border-bottom: none;" }
-
-[![UKRI](/uploads/UKRI logo.png){: style="max-height: 60px; width: auto; display: inline-block; vertical-align: middle; margin: 0 1rem;" }](https://www.ukri.org/)
-{: style="display: inline-block; vertical-align: middle; margin: 0 1rem; text-decoration: none; border-bottom: none;" }
+[![School of Informatics, University of Edinburgh](/uploads/University_of_Edinburgh_School_of_Informatics_Logo.gif){: style="max-height: 55px; width: auto; display: block;" }](https://informatics.ed.ac.uk/){: style="display: inline-block; vertical-align: middle; margin: 0 0.75rem; text-decoration: none; border-bottom: none;" }
+[![CDT in Designing Responsible Natural Language Processing](/uploads/DR-NLP-LogoLong-Variant2WithGraphic-whitenoborder.png){: style="max-height: 55px; width: auto; display: block;" }](https://www.responsiblenlp.org/){: style="display: inline-block; vertical-align: middle; margin: 0 0.75rem; text-decoration: none; border-bottom: none;" }
+[![UKRI](/uploads/UKRI%20logo.png){: style="max-height: 55px; width: auto; display: block;" }](https://www.ukri.org/){: style="display: inline-block; vertical-align: middle; margin: 0 0.75rem; text-decoration: none; border-bottom: none;" }
+{: style="text-align: center; margin-top: 3rem;" }
