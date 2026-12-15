@@ -1,0 +1,76 @@
+media:
+  input: site/uploads
+  output: /uploads
+
+content:
+  - name: projects
+    label: Projects
+    type: collection
+    path: site/collections/_projects
+    view:
+      fields: [title, subtitle, date, image]
+    fields:
+      - name: title
+        label: Title
+        type: string
+      - name: subtitle
+        label: Subtitle
+        type: string
+      - name: date
+        label: Date
+        type: string
+      - name: image
+        label: Cover Image
+        type: image
+      - name: body
+        label: Content
+        type: rich-text
+
+  - name: posts
+    label: Blog Posts
+    type: collection
+    path: site/collections/_posts
+    view:
+      fields: [title, date, image]
+    fields:
+      - name: title
+        label: Title
+        type: string
+      - name: description
+        label: Description
+        type: text
+      - name: date
+        label: Date
+        type: string
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+      - name: image
+        label: Featured Image
+        type: image
+      - name: body
+        label: Content
+        type: rich-text
+
+  - name: pages
+    label: Pages
+    type: collection
+    path: site/collections/_pages
+    fields:
+      - name: title
+        label: Title
+        type: string
+      - name: body
+        label: Content
+        type: rich-text
+
+  - name: general_settings
+    label: Site Settings
+    type: file
+    path: site/_data/general_settings.yml
+
+  - name: navigation
+    label: Navigation Menu
+    type: file
+    path: site/_data/navigation.yml
