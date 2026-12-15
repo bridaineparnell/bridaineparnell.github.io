@@ -1,6 +1,6 @@
 ---
 _schema: default
-date: 2025-12-03T07:50:00Z
+date: 2025-12-03
 title: Conference Panel
 subtitle: "Regimes of Control: Digital Identities and Technological Entanglements"
 image: /uploads/1280px-bgc-skyline-bf-homes-drone-distant-au-paranaque-city-01-04-2026.jpg
